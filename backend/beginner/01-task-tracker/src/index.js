@@ -1,7 +1,8 @@
-const userName = process.argv[2];
+import { addTask } from "./add.js";
 
-if (!userName) {
-  console.log("Please provide a name.");
-} else {
-  console.log(`Hello, ${userName}!`);
+const command = process.argv[2];
+const taskDescription = process.argv[3];
+
+if (command === "add" && taskDescription) {
+  await addTask(taskDescription);
 }
