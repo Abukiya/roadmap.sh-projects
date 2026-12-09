@@ -1,10 +1,14 @@
 import { addTask } from "./add.js";
 import { displayTasks } from "./display.js";
-const command = process.argv[2];
-const taskDescription = process.argv[3];
+import { updatedTasks } from "./update.js";
 
-if (command === "add" && taskDescription) {
-  await addTask(taskDescription);
-} else if (command === "display") {
+const command = process.argv[2];
+const commandsecond = process.argv[3];
+const commandthird = process.argv[4];
+if (command === "add" && commandsecond) {
+  await addTask(commandsecond);
+} else if (command === "list") {
   await displayTasks();
+} else if (command === "update" && commandsecond && commandthird) {
+  updatedTasks(commandsecond, commandthird);
 }
