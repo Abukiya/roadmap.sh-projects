@@ -4,7 +4,7 @@ export async function markinProgress(id) {
   const data = await fs.readFile("tasks.json", "utf-8");
   const tasks = JSON.parse(data);
   const tasks_length = tasks.length;
-  const newStatus = "in pregress";
+  const newStatus = "in-pregress";
   for (let i = 0; i < tasks_length; i++) {
     if (i === id - 1) {
       console.log(

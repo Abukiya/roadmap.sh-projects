@@ -3,6 +3,7 @@ import { displayTasks } from "./display.js";
 import { updatedTasks } from "./update.js";
 import { markDone } from "./update_status.js";
 import { markinProgress } from "./mark-in-progress.js";
+import { deleteTask } from "./task-delete.js";
 const command = process.argv[2];
 const commandsecond = process.argv[3];
 const commandthird = process.argv[4];
@@ -16,4 +17,6 @@ if (command === "add" && commandsecond) {
   markDone(commandsecond);
 } else if (command === "mark-in-progress" && commandsecond) {
   markinProgress(commandsecond);
+} else if (command === "delete" && commandsecond) {
+  deleteTask(commandsecond);
 }
