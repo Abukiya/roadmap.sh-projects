@@ -7,7 +7,7 @@ export async function updatedTasks(id, newDescription) {
   for (let i = 0; i < tasks_length; i++) {
     if (i === id - 1) {
       console.log(
-        `Upddated the task with id ${i} and with description ${tasks[i].description} to ${newDescription}`,
+        `Upddated the task with id ${i + 1} and with description ${tasks[i].description} to ${newDescription}`,
       );
       tasks[i].description = newDescription;
     }
