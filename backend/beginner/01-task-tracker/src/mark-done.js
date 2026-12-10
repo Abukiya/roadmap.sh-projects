@@ -11,6 +11,7 @@ export async function markDone(id) {
         `Upddated the task with id ${i + 1} and with status ${tasks[i].status} to ${newStatus}`,
       );
       tasks[i].status = newStatus;
+      tasks[i].updatedAt = new Date().toISOString();
     }
   }
 
