@@ -127,5 +127,6 @@ Click any image to go to the project directory.
 #### Beginner
 
 <!--[Task Tracker](https://roadmap.sh/projects/task-tracker)-->
+<!--[GitHub User Activity](https://roadmap.sh/projects/github-user-activity)-->
 
 CLI project — see the project README for a terminal demo.

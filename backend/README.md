@@ -15,6 +15,7 @@ backend/
 
 ### Beginner
 - [Task Tracker](beginner/01-task-tracker/)
+- [GitHub User Activity](beginner/02-github-user-actvity/)
 
 ## Tech Stack
 
