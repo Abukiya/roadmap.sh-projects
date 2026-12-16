@@ -1,0 +1,14 @@
+[
+  {
+    "id": "c44deab8-17b6-4f45-bf02-8ff025a5e664",
+    "createdAt": "2026-12-16T12:32:16.151Z",
+    "description": "dinner",
+    "amount": "10"
+  },
+  {
+    "id": "51b01240-b08e-4f9a-a759-cfa98059d635",
+    "createdAt": "2026-12-16T12:46:47.555Z",
+    "description": "kurs",
+    "amount": "80"
+  }
+]
