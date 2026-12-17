@@ -128,5 +128,6 @@ Click any image to go to the project directory.
 
 <!--[Task Tracker](https://roadmap.sh/projects/task-tracker)-->
 <!--[GitHub User Activity](https://roadmap.sh/projects/github-user-activity)-->
+<!--[Expense Tracker](https://roadmap.sh/projects/expense-tracker)-->
 
 CLI project — see the project README for a terminal demo.

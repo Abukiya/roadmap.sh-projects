@@ -16,6 +16,7 @@ backend/
 ### Beginner
 - [Task Tracker](beginner/01-task-tracker/)
 - [GitHub User Activity](beginner/02-github-user-actvity/)
+- [Expense Tracker](beginner/03-expense-tracker/)
 
 ## Tech Stack
 
@@ -23,6 +24,7 @@ backend/
 - ES Modules
 - `node:fs/promises`
 - `process.argv`
+- `commander`
 
 ## Author
 
