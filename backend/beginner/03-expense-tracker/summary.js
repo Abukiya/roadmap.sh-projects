@@ -13,7 +13,7 @@ export async function summary(month) {
     }
     const expenses_length = filteredExpenses.length;
     for (let i = 0; i < expenses_length; i++) {
-      summary = summary + parseInt(expenses[i].amount);
+      summary = summary + parseInt(filteredExpenses[i].amount);
     }
     console.log(`Total expenses: ${summary}`);
   } catch {
