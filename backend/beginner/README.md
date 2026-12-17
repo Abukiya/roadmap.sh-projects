@@ -9,6 +9,7 @@ Beginner-level backend projects from [roadmap.sh](https://roadmap.sh/projects).
 | 1 | [Task Tracker](01-task-tracker/) | A command-line task tracker backed by a JSON file |
 | 2 | [GitHub User Activity](02-github-user-actvity/) | A CLI that prints a GitHub user's recent public activity |
 | 3 | [Expense Tracker](03-expense-tracker/) | A CLI expense tracker built with Commander.js |
+| 4 | [Number Guessing Game](04-number-guessing-game/) | An interactive CLI number guessing game built with Inquirer.js |
 
 ## Tech Stack
 

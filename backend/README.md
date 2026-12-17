@@ -17,6 +17,7 @@ backend/
 - [Task Tracker](beginner/01-task-tracker/)
 - [GitHub User Activity](beginner/02-github-user-actvity/)
 - [Expense Tracker](beginner/03-expense-tracker/)
+- [Number Guessing Game](beginner/04-number-guessing-game/)
 
 ## Tech Stack
 
