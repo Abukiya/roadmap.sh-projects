@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-import { addExpense } from "./add.js";
 import { Command } from "commander";
+import { addExpense } from "./add.js";
 import { displayExpenses } from "./display.js";
 import { deleteExpense } from "./task-delete.js";
 import { summary } from "./summary.js";
@@ -45,8 +45,9 @@ program
 program
   .command("summary")
   .description("Display summary of expenses")
-  .action(() => {
-    summary();
+  .option("-m, --month <month>", "Filter expenses by month")
+  .action((options) => {
+    summary(options.month);
   });
 
 program.parse();
