@@ -130,5 +130,12 @@ Click any image to go to the project directory.
 <!--[GitHub User Activity](https://roadmap.sh/projects/github-user-activity)-->
 <!--[Expense Tracker](https://roadmap.sh/projects/expense-tracker)-->
 <!--[Number Guessing Game](https://roadmap.sh/projects/number-guessing-game)-->
+<!--[Unit Converter](https://roadmap.sh/projects/unit-converter)-->
 
-CLI project — see the project README for a terminal demo.
+Click any image to go to the project directory.
+
+|                                                                                                                                                                                                                     |     |     |
+| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-: | :-: |
+| [![Unit Converter](backend/beginner/05-unit-converter/screenshot.png)](https://github.com/Abukiya/roadmap.sh_projects/tree/main/backend/beginner/05-unit-converter)<br>Unit Converter |     |     |
+
+CLI projects — see each project's README for a terminal demo.
