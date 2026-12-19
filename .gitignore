@@ -28,3 +28,5 @@ tasks.json
 *.njsproj
 *.sln
 *.sw?.agents
+/backend/beginner/05-unit-converter/TESTING.md
+/backend/beginner/05-unit-converter/BUILDING.md
