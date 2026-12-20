@@ -20,3 +20,7 @@ export function getReadingTimeMinutes(content: string): number {
 
   return Math.max(1, Math.ceil(wordCount / WORDS_PER_MINUTE));
 }
+
+export function getArticleBodyMarkdown(content: string): string {
+  return content.replace(/^\s*#\s+[^\n]*(?:\n+|$)/, "").trim();
+}
