@@ -7,12 +7,12 @@ interface ArticleContentProps {
 
 const markdownComponents: Components = {
   h1: ({ children }) => (
-    <h2 className="text-balance pt-gutter-sm font-headline text-headline-lg text-light-on-surface first:pt-0 bg bg-amber-300">
+    <h2 className="text-balance pt-gutter-sm font-headline text-headline-lg text-light-on-surface first:pt-0 bg">
       {children}
     </h2>
   ),
   h2: ({ children }) => (
-    <h2 className="text-balance pt-gutter-sm font-headline text-headline-md text-light-on-surface first:pt-0 bg-amber-300">
+    <h2 className="text-balance pt-gutter-sm font-headline text-headline-md text-light-on-surface first:pt-0">
       {children}
     </h2>
   ),
@@ -22,7 +22,7 @@ const markdownComponents: Components = {
     </h3>
   ),
   p: ({ children }) => (
-    <p className="text-pretty font-body text-body-lg text-light-on-surface bg-amber-200">
+    <p className="text-pretty font-body text-body-lg text-light-on-surfac">
       {children}
     </p>
   ),

@@ -34,7 +34,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${ibmPlexSans.variable} ${ibmPlexMono.variable} h-full antialiased`}
+      className={`${spaceGrotesk.variable} ${ibmPlexSans.variable} ${ibmPlexMono.variable} h-full scroll-pt-16 antialiased`}
     >
       <body className="flex min-h-screen flex-col bg-light-surface font-body text-light-on-surface selection:bg-light-primary selection:text-light-on-primary">
         <SiteHeader />
