@@ -10,6 +10,8 @@ import {
   getReadingTimeMinutes,
 } from "@/features/articles/utils/format";
 
+export const instant = false;
+
 interface ArticlePageProps {
   params: Promise<{ id: string }>;
 }
