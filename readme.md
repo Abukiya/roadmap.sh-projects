@@ -131,11 +131,12 @@ Click any image to go to the project directory.
 <!--[Expense Tracker](https://roadmap.sh/projects/expense-tracker)-->
 <!--[Number Guessing Game](https://roadmap.sh/projects/number-guessing-game)-->
 <!--[Unit Converter](https://roadmap.sh/projects/unit-converter)-->
+<!--[Personal Blog](https://roadmap.sh/projects/personal-blog)-->
 
 Click any image to go to the project directory.
 
-|                                                                                                                                                                                                                     |     |     |
-| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-: | :-: |
-| [![Unit Converter](backend/beginner/05-unit-converter/screenshot.png)](https://github.com/Abukiya/roadmap.sh_projects/tree/main/backend/beginner/05-unit-converter)<br>Unit Converter |     |     |
+|                                                                                                                                                                                                                     |                                                                                                                                                                                                         |     |
+| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-: |
+| [![Unit Converter](backend/beginner/05-unit-converter/screenshot.png)](https://github.com/Abukiya/roadmap.sh_projects/tree/main/backend/beginner/05-unit-converter)<br>Unit Converter | [![Personal Blog](backend/beginner/06-personal-blog/screenshot.png)](https://github.com/Abukiya/roadmap.sh_projects/tree/main/backend/beginner/06-personal-blog)<br>Personal Blog |     |
 
 CLI projects — see each project's README for a terminal demo.

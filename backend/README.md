@@ -19,6 +19,7 @@ backend/
 - [Expense Tracker](beginner/03-expense-tracker/)
 - [Number Guessing Game](beginner/04-number-guessing-game/)
 - [Unit Converter](beginner/05-unit-converter/)
+- [Personal Blog](beginner/06-personal-blog/)
 
 ## Tech Stack
 
@@ -27,6 +28,8 @@ backend/
 - `node:fs/promises`
 - `process.argv`
 - `commander`
+- React + Vite (project 5)
+- Next.js + React + Tailwind CSS (project 6)
 
 ## Author
 
