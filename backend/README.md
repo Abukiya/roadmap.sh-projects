@@ -20,6 +20,7 @@ backend/
 - [Number Guessing Game](beginner/04-number-guessing-game/)
 - [Unit Converter](beginner/05-unit-converter/)
 - [Personal Blog](beginner/06-personal-blog/)
+- [Weather API Wrapper Service](beginner/07-weather-api-wrapper-service/)
 
 ## Tech Stack
 
@@ -30,6 +31,7 @@ backend/
 - `commander`
 - React + Vite (project 5)
 - Next.js + React + Tailwind CSS (project 6)
+- Express + dotenv + express-rate-limit (project 7)
 
 ## Author
 

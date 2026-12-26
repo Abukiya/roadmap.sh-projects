@@ -132,6 +132,7 @@ Click any image to go to the project directory.
 <!--[Number Guessing Game](https://roadmap.sh/projects/number-guessing-game)-->
 <!--[Unit Converter](https://roadmap.sh/projects/unit-converter)-->
 <!--[Personal Blog](https://roadmap.sh/projects/personal-blog)-->
+<!--[Weather API Wrapper Service](https://roadmap.sh/projects/weather-api-wrapper-service)-->
 
 Click any image to go to the project directory.
 

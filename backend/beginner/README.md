@@ -12,6 +12,7 @@ Beginner-level backend projects from [roadmap.sh](https://roadmap.sh/projects).
 | 4 | [Number Guessing Game](04-number-guessing-game/) | An interactive CLI number guessing game built with Inquirer.js |
 | 5 | [Unit Converter](05-unit-converter/) | A React app that converts length, weight, temperature, volume and area |
 | 6 | [Personal Blog](06-personal-blog/) | A Next.js personal blog with a public article reader and a Basic-Auth-protected admin dashboard |
+| 7 | [Weather API Wrapper Service](07-weather-api-wrapper-service/) | An Express API that wraps the Visual Crossing weather API with caching, rate limiting and error handling |
 
 ## Tech Stack
 
@@ -22,6 +23,7 @@ Beginner-level backend projects from [roadmap.sh](https://roadmap.sh/projects).
 - `commander`
 - React + Vite (project 5)
 - Next.js + React + Tailwind CSS (project 6)
+- Express + dotenv + express-rate-limit (project 7)
 
 ## Author
 
