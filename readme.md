@@ -133,6 +133,7 @@ Click any image to go to the project directory.
 <!--[Unit Converter](https://roadmap.sh/projects/unit-converter)-->
 <!--[Personal Blog](https://roadmap.sh/projects/personal-blog)-->
 <!--[Weather API Wrapper Service](https://roadmap.sh/projects/weather-api-wrapper-service)-->
+<!--[Blogging Platform API](https://roadmap.sh/projects/blogging-platform-api)-->
 
 Click any image to go to the project directory.
 

@@ -21,6 +21,7 @@ backend/
 - [Unit Converter](beginner/05-unit-converter/)
 - [Personal Blog](beginner/06-personal-blog/)
 - [Weather API Wrapper Service](beginner/07-weather-api-wrapper-service/)
+- [Blogging Platform API](beginner/08-blogging-platform-api/)
 
 ## Tech Stack
 
@@ -32,6 +33,7 @@ backend/
 - React + Vite (project 5)
 - Next.js + React + Tailwind CSS (project 6)
 - Express + dotenv + express-rate-limit (project 7)
+- Express + PostgreSQL + `pg` + dotenv (project 8)
 
 ## Author
 
