@@ -1,9 +1,17 @@
 import pool from "../db/pool.js";
 
 export async function getposts(req, res) {
+  const term = req.query.term?.trim();
   try {
-    const result = await pool.query("SELECT * FROM posts ORDER BY id");
-
+    let result;
+    if (term) {
+      result = await pool.query(
+        "SELECT * FROM posts WHERE title ILIKE $1 OR content ILIKE $1 OR category ILIKE $1 ORDER BY id",
+        [`%${term}%`],
+      );
+    } else {
+      result = await pool.query("SELECT * FROM posts ORDER BY id");
+    }
     res.json(result.rows);
   } catch (error) {
     console.error(error);
