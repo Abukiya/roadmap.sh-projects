@@ -1,0 +1,9 @@
+import { Router } from "express";
+import authMiddleware from "../middleware/authMiddleware.js";
+import { createTodo, getTodos } from "../controllers/todoControllers.js";
+const todoRouter = Router();
+
+todoRouter.post("/", authMiddleware, createTodo);
+todoRouter.get("/", authMiddleware, getTodos);
+
+export default todoRouter;

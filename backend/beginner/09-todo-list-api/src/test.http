@@ -1,0 +1,46 @@
+### 
+
+@baseUrl = http://localhost:3000
+
+
+### register user
+
+POST {{baseUrl}}/auth/register HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "name": "jah",
+  "password": "password123"
+}
+
+
+### login user
+
+# @name login
+
+POST {{baseUrl}}/auth/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+
+### create todo
+
+POST {{baseUrl}}/todos HTTP/1.1
+Authorization: Bearer {{login.response.body.$.token}}
+Content-Type: application/json
+
+{
+  "description": "test description",
+  "title": "test todo"
+}
+
+
+### get todos
+
+GET {{baseUrl}}/todos HTTP/1.1
+Authorization: Bearer {{login.response.body.$.token}}
