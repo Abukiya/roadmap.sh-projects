@@ -3,6 +3,12 @@ import bcrypt from "bcrypt";
 import jsonwebtoken from "jsonwebtoken";
 import { env } from "../config/env.js";
 
+function signToken(userId) {
+  return jsonwebtoken.sign({ id: userId }, env.jwtSecret, {
+    expiresIn: "1h",
+  });
+}
+
 export async function registerUser(req, res) {
   try {
     const { name, email, password } = req.body;
@@ -50,8 +56,11 @@ export async function registerUser(req, res) {
       `INSERT INTO users (name, email, password) VALUES ($1, $2, $3) RETURNING id, name, email, created_at`,
       [name, normalizedEmail, hashedPassword],
     );
+    const user = result.rows[0];
+    const token = signToken(user.id);
     res.status(201).json({
-      user: result.rows[0],
+      user,
+      token,
     });
   } catch (error) {
     if (error.code === "23505") {
@@ -97,9 +106,7 @@ export async function loginUser(req, res) {
       });
       return;
     }
-    const token = jsonwebtoken.sign({ id: user.rows[0].id }, env.jwtSecret, {
-      expiresIn: "1h",
-    });
+    const token = signToken(user.rows[0].id);
 
     res.status(200).json({
       message: "Login successful",
