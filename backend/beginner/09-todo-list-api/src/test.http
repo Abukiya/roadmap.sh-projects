@@ -9,9 +9,9 @@ POST {{baseUrl}}/auth/register HTTP/1.1
 Content-Type: application/json
 
 {
-  "email": "test@example.com",
+  "email": "test@mail.com",
   "name": "jah",
-  "password": "password123"
+  "password": "12345678"
 }
 
 
@@ -23,8 +23,21 @@ POST {{baseUrl}}/auth/login HTTP/1.1
 Content-Type: application/json
 
 {
-  "email": "test@example.com",
-  "password": "password123"
+  "email": "test@mail.com",
+  "password": "12345678"
+}
+
+
+### login with user 2
+
+# @name login
+
+POST {{baseUrl}}/auth/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "yadaman37@gmail.com",
+  "password": "mypaadadfaada"
 }
 
 
@@ -43,4 +56,10 @@ Content-Type: application/json
 ### get todos
 
 GET {{baseUrl}}/todos HTTP/1.1
+Authorization: Bearer {{login.response.body.$.token}}
+
+
+### get todo by id
+
+GET {{baseUrl}}/todos/2 HTTP/1.1
 Authorization: Bearer {{login.response.body.$.token}}
