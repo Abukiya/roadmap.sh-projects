@@ -82,3 +82,58 @@ export async function getTodoById(req, res) {
     });
   }
 }
+
+export async function updateTodo(req, res) {
+  try {
+    const todoId = Number(req.params.id);
+    const userId = req.user.id;
+    if (!Number.isInteger(todoId) || todoId <= 0) {
+      return res.status(400).json({
+        message: "Invalid Todo ID",
+      });
+    }
+    const { title, description } = req.body;
+    const timestamp = new Date().toISOString();
+    const result = await pool.query(
+      `update todos set title = $1, description = $2, updated_at = $3 where id = $4 and user_id = $5 returning *`,
+      [title, description, timestamp, todoId, userId],
+    );
+    if (result.rows.length === 0) {
+      return res.status(404).json({
+        message: "Todo not found or you do not have permission to update it",
+      });
+    }
+    return res.status(200).json({
+      updatedTodo: result.rows[0],
+    });
+  } catch (error) {
+    console.error("Update Todo error:", error);
+    return res.status(500).json({
+      message: "Internal server error",
+    });
+  }
+}
+
+export async function deleteTodo(req, res) {
+  try {
+    const todoId = Number(req.params.id);
+    const userId = req.user.id;
+    const result = await pool.query(
+      `delete from todos where id = $1 and user_id = $2 returning *`,
+      [todoId, userId],
+    );
+    if (result.rows.length === 0) {
+      return res.status(404).json({
+        message: "Todo not found or you do not have permission to delete it",
+      });
+    }
+    return res.status(200).json({
+      deletedTodo: result.rows[0],
+    });
+  } catch (error) {
+    console.error("Delete Todo error:", error);
+    return res.status(500).json({
+      message: "Internal server error",
+    });
+  }
+}

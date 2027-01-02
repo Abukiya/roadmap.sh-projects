@@ -61,5 +61,23 @@ Authorization: Bearer {{login.response.body.$.token}}
 
 ### get todo by id
 
-GET {{baseUrl}}/todos/2 HTTP/1.1
+GET {{basjUrl}}/todos/2 HTTP/1.1
+Authorization: Bearer {{login.response.body.$.token}}
+
+
+### unpdate todo by id
+
+PUT {{baseUrl}}/todos/2 HTTP/1.1
+Authorization: Bearer {{login.response.body.$.token}}
+Content-Type: application/json
+
+{
+  "description": "updated description",
+  "title": "updated todo"
+}
+
+
+### delete todo by id
+
+DELETE {{baseUrl}}/todos/2 HTTP/1.1
 Authorization: Bearer {{login.response.body.$.token}}
