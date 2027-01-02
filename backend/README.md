@@ -22,6 +22,7 @@ backend/
 - [Personal Blog](beginner/06-personal-blog/)
 - [Weather API Wrapper Service](beginner/07-weather-api-wrapper-service/)
 - [Blogging Platform API](beginner/08-blogging-platform-api/)
+- [Todo List API](beginner/09-todo-list-api/)
 
 ## Tech Stack
 
@@ -34,6 +35,7 @@ backend/
 - Next.js + React + Tailwind CSS (project 6)
 - Express + dotenv + express-rate-limit (project 7)
 - Express + PostgreSQL + `pg` + dotenv (project 8)
+- Express + PostgreSQL + `pg` + bcrypt + jsonwebtoken + dotenv (project 9)
 
 ## Author
 

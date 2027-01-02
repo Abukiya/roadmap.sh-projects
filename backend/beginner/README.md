@@ -14,6 +14,7 @@ Beginner-level backend projects from [roadmap.sh](https://roadmap.sh/projects).
 | 6 | [Personal Blog](06-personal-blog/) | A Next.js personal blog with a public article reader and a Basic-Auth-protected admin dashboard |
 | 7 | [Weather API Wrapper Service](07-weather-api-wrapper-service/) | An Express API that wraps the Visual Crossing weather API with caching, rate limiting and error handling |
 | 8 | [Blogging Platform API](08-blogging-platform-api/) | An Express and PostgreSQL API for blog post CRUD operations and text filtering |
+| 9 | [Todo List API](09-todo-list-api/) | An Express and PostgreSQL API with JWT authentication and user-scoped todo CRUD operations |
 
 ## Tech Stack
 
@@ -26,6 +27,7 @@ Beginner-level backend projects from [roadmap.sh](https://roadmap.sh/projects).
 - Next.js + React + Tailwind CSS (project 6)
 - Express + dotenv + express-rate-limit (project 7)
 - Express + PostgreSQL + `pg` + dotenv (project 8)
+- Express + PostgreSQL + `pg` + bcrypt + jsonwebtoken + dotenv (project 9)
 
 ## Author
 
